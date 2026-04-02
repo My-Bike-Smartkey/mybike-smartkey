@@ -1,0 +1,110 @@
+name: "📡 Connectivity Issue"
+description: "Báo cáo sự cố kết nối Bluetooth với xe"
+title: "[BLE]: "
+labels: ["bluetooth", "connectivity", "triage"]
+assignees: []
+
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ## Sự cố kết nối Bluetooth
+        Vui lòng cung cấp chi tiết về sự cố kết nối để chúng tôi hỗ trợ nhanh nhất.
+
+  - type: dropdown
+    id: platform
+    attributes:
+      label: "Nền tảng"
+      options:
+        - iOS
+        - Android
+      default: 0
+    validations:
+      required: true
+
+  - type: input
+    id: app-version
+    attributes:
+      label: "Phiên bản ứng dụng"
+      placeholder: "VD: 2.0.0 (Build 3)"
+    validations:
+      required: true
+
+  - type: input
+    id: device
+    attributes:
+      label: "Thiết bị & phiên bản OS"
+      placeholder: "VD: iPhone 15 Pro - iOS 18.2"
+    validations:
+      required: true
+
+  - type: input
+    id: bike-model
+    attributes:
+      label: "Mẫu xe & phiên bản firmware"
+      placeholder: "VD: Weaver 200 - Firmware BMS 1.10.4"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: issue-type
+    attributes:
+      label: "Loại sự cố"
+      options:
+        - Không thể kết nối lần đầu (Pairing)
+        - Mất kết nối đột ngột (Disconnection)
+        - Không thể kết nối lại (Reconnection)
+        - Kết nối chậm / timeout
+        - Mở/Khóa xe không phản hồi
+        - Khác
+      default: 0
+    validations:
+      required: true
+
+  - type: textarea
+    id: description
+    attributes:
+      label: "Mô tả sự cố"
+      description: "Mô tả chi tiết sự cố kết nối"
+      placeholder: |
+        - Khoảng cách giữa điện thoại và xe: ~2m
+        - Bluetooth bật/tắt: Đã bật
+        - Xe đang ở trạng thái: Tắt máy / Nổ máy
+        - Sự cố xảy ra lần đầu hay thường xuyên?
+    validations:
+      required: true
+
+  - type: textarea
+    id: environment
+    attributes:
+      label: "Điều kiện môi trường"
+      description: "Mô tả môi trường xung quanh khi xảy ra sự cố"
+      placeholder: |
+        - Vị trí: Bãi đỗ xe ngầm / Ngoài trời / Trong nhà
+        - Có nhiều thiết bị BLE khác gần đó không?
+        - Thời gian xảy ra: Sáng / Trưa / Tối
+    validations:
+      required: false
+
+  - type: textarea
+    id: steps-tried
+    attributes:
+      label: "Các bước đã thử"
+      description: "Bạn đã thử những gì để khắc phục?"
+      placeholder: |
+        - [ ] Tắt/Bật Bluetooth
+        - [ ] Khởi động lại ứng dụng
+        - [ ] Khởi động lại điện thoại
+        - [ ] Xóa ghép nối (Forget) và ghép lại
+        - [ ] Cài đặt lại ứng dụng
+    validations:
+      required: false
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: "BLE Logs"
+      description: "Xuất log từ ứng dụng (Cài đặt > Xuất log) và đính kèm tại đây"
+      placeholder: "Kéo thả file log vào đây..."
+    validations:
+      required: false

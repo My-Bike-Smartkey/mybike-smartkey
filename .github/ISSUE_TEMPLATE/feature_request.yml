@@ -1,0 +1,61 @@
+name: "✨ Feature Request"
+description: "Đề xuất tính năng mới cho ứng dụng MyBike Smartkey"
+title: "[Feature]: "
+labels: ["enhancement", "triage"]
+assignees: []
+
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ## Đề xuất tính năng mới
+        Chúng tôi luôn muốn cải thiện MyBike Smartkey. Hãy chia sẻ ý tưởng của bạn!
+
+  - type: dropdown
+    id: platform
+    attributes:
+      label: "Nền tảng áp dụng"
+      description: "Tính năng này dành cho nền tảng nào?"
+      multiple: true
+      options:
+        - iOS
+        - Android
+        - Cả hai
+      default: 2
+    validations:
+      required: true
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: "Vấn đề liên quan"
+      description: "Mô tả vấn đề mà tính năng này sẽ giải quyết"
+      placeholder: "Tôi thường gặp khó khăn khi..."
+    validations:
+      required: true
+
+  - type: textarea
+    id: solution
+    attributes:
+      label: "Giải pháp đề xuất"
+      description: "Mô tả chi tiết tính năng bạn muốn"
+      placeholder: "Tôi muốn có khả năng..."
+    validations:
+      required: true
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: "Giải pháp thay thế"
+      description: "Bạn đã xem xét giải pháp nào khác chưa?"
+      placeholder: "Hiện tại tôi đang giải quyết bằng cách..."
+    validations:
+      required: false
+
+  - type: textarea
+    id: context
+    attributes:
+      label: "Thông tin bổ sung"
+      description: "Thêm ảnh, mockup hoặc thông tin bổ sung (nếu có)"
+    validations:
+      required: false

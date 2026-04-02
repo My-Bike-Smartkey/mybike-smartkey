@@ -1,0 +1,21 @@
+{
+  "name": "mybike-smartkey",
+  "version": "2.0.0",
+  "description": "Official support repository for MyBike Smartkey - BLE smart key app for MyBike electric motorcycles",
+  "homepage": "https://mybike.app",
+  "bugs": {
+    "url": "https://github.com/mybike-technology/mybike-smartkey/issues"
+  },
+  "author": "MyBike Technology",
+  "license": "SEE LICENSE IN LICENSE.md",
+  "private": false,
+  "keywords": [
+    "mybike",
+    "smartkey",
+    "bluetooth",
+    "ble",
+    "electric-motorcycle",
+    "ios",
+    "android"
+  ]
+}

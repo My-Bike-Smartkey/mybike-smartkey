@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: "📧 Hỗ trợ kỹ thuật"
+    url: "mailto:support@mybike.app"
+    about: "Liên hệ đội ngũ hỗ trợ kỹ thuật qua email"
+  - name: "💬 Cộng đồng MyBike"
+    url: "https://mybike.app/community"
+    about: "Tham gia thảo luận với cộng đồng người dùng MyBike"

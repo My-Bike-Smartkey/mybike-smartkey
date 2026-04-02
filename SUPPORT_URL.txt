@@ -1,0 +1,4 @@
+# Support URL for App Store Connect
+# This page will redirect to the GitHub Issues page
+
+URL=https://github.com/mybike-technology/mybike-smartkey/issues

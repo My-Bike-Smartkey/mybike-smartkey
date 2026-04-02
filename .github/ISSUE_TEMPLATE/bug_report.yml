@@ -1,0 +1,110 @@
+name: "🐛 Bug Report"
+description: "Báo cáo lỗi kỹ thuật trong ứng dụng MyBike Smartkey"
+title: "[Bug]: "
+labels: ["bug", "triage"]
+assignees: []
+
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ## Cảm ơn bạn đã báo cáo lỗi!
+        Vui lòng cung cấp thông tin chi tiết để chúng tôi có thể khắc phục nhanh nhất.
+
+  - type: dropdown
+    id: platform
+    attributes:
+      label: "Nền tảng"
+      description: "Bạn đang sử dụng nền tảng nào?"
+      options:
+        - iOS
+        - Android
+      default: 0
+    validations:
+      required: true
+
+  - type: input
+    id: app-version
+    attributes:
+      label: "Phiên bản ứng dụng"
+      description: "Xem trong Cài đặt > Về ứng dụng"
+      placeholder: "VD: 2.0.0 (Build 3)"
+    validations:
+      required: true
+
+  - type: input
+    id: device
+    attributes:
+      label: "Thiết bị"
+      description: "Tên thiết bị và phiên bản hệ điều hành"
+      placeholder: "VD: iPhone 15 Pro - iOS 18.2"
+    validations:
+      required: true
+
+  - type: input
+    id: bike-model
+    attributes:
+      label: "Mẫu xe"
+      description: "Mẫu xe MyBike bạn đang sử dụng"
+      placeholder: "VD: Dat Bike Weaver 200, Quantum"
+    validations:
+      required: false
+
+  - type: textarea
+    id: description
+    attributes:
+      label: "Mô tả lỗi"
+      description: "Mô tả rõ ràng lỗi bạn gặp phải"
+      placeholder: "Khi tôi nhấn nút mở khóa, ứng dụng hiển thị lỗi kết nối..."
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: "Các bước tái hiện"
+      description: "Các bước để tái hiện lỗi"
+      placeholder: |
+        1. Mở ứng dụng MyBike Smartkey
+        2. Nhấn nút 'Kết nối'
+        3. Chờ 10 giây
+        4. Lỗi xuất hiện...
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: "Kết quả mong đợi"
+      description: "Bạn mong đợi điều gì sẽ xảy ra?"
+      placeholder: "Xe sẽ được mở khóa thành công sau 2-3 giây"
+    validations:
+      required: true
+
+  - type: textarea
+    id: actual
+    attributes:
+      label: "Kết quả thực tế"
+      description: "Điều gì thực sự xảy ra?"
+      placeholder: "Ứng dụng hiển thị 'Connection Failed' và không thể kết nối lại"
+    validations:
+      required: true
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: "Logs / Screenshots"
+      description: "Đính kèm log hoặc ảnh chụp màn hình (nếu có)"
+      placeholder: "Kéo thả ảnh hoặc paste log vào đây..."
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: terms
+    attributes:
+      label: "Xác nhận"
+      options:
+        - label: "Tôi đã tìm kiếm các issue hiện có và không tìm thấy trùng lặp"
+          required: true
+        - label: "Tôi đã thử khởi động lại ứng dụng và thiết bị"
+          required: false
