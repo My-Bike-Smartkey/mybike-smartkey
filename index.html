@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MyBike Smartkey – Điều khiển xe máy điện thông minh</title>
+  <meta name="description" content="Ứng dụng chính thức điều khiển xe máy điện MyBike qua Bluetooth. Mở khóa, theo dõi trạng thái, và quản lý xe từ điện thoại.">
+  <meta name="keywords" content="MyBike, Smartkey, Bluetooth, BLE, xe máy điện, smartkey, mở khóa">
+  <meta property="og:title" content="MyBike Smartkey">
+  <meta property="og:description" content="Điều khiển xe máy điện MyBike thông minh qua Bluetooth">
+  <meta property="og:type" content="website">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Navigation -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="/" class="nav-logo">
+        <div class="logo-icon">
+          <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect width="32" height="32" rx="8" fill="url(#logo-grad)"/>
+            <path d="M10 22V10h4l4 6 4-6h4v12h-3.5v-7.5L19 18h-2l-3.5-3.5V22H10z" fill="white"/>
+            <defs><linearGradient id="logo-grad" x1="0" y1="0" x2="32" y2="32"><stop stop-color="#6366f1"/><stop offset="1" stop-color="#8b5cf6"/></linearGradient></defs>
+          </svg>
+        </div>
+        <span>MyBike Smartkey</span>
+      </a>
+      <div class="nav-links">
+        <a href="#features">Tính năng</a>
+        <a href="#security">Bảo mật</a>
+        <a href="#support">Hỗ trợ</a>
+        <a href="privacy.html">Quyền riêng tư</a>
+      </div>
+      <button class="nav-toggle" id="nav-toggle" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobile-menu">
+    <a href="#features">Tính năng</a>
+    <a href="#security">Bảo mật</a>
+    <a href="#support">Hỗ trợ</a>
+    <a href="privacy.html">Quyền riêng tư</a>
+    <a href="license.html">Giấy phép</a>
+    <a href="terms.html">Điều khoản</a>
+  </div>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-bg">
+      <div class="hero-glow hero-glow-1"></div>
+      <div class="hero-glow hero-glow-2"></div>
+      <div class="hero-grid"></div>
+    </div>
+    <div class="hero-content">
+      <div class="hero-badge">
+        <span class="badge-dot"></span>
+        Phiên bản 2.0 – Hoàn toàn mới
+      </div>
+      <h1>Điều khiển xe máy điện<br><span class="gradient-text">thông minh hơn.</span></h1>
+      <p class="hero-subtitle">
+        Mở khóa, theo dõi trạng thái và quản lý xe MyBike của bạn 
+        từ điện thoại qua kết nối Bluetooth Low Energy an toàn.
+      </p>
+      <div class="hero-buttons">
+        <a href="https://apps.apple.com/app/mybike-smartkey/id0000000000" class="btn btn-primary">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg>
+          App Store
+        </a>
+        <a href="https://play.google.com/store/apps/details?id=app.mybike.smartkey" class="btn btn-secondary">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M3.18 23.73c.44.13.89-.08 1.15-.38L12 15.17l-3.39-3.39-6.86 9.82c-.39.56-.03 1.2.43 1.13zM22.18 10.3l-4.26-2.46-3.65 3.65 3.65 3.65 4.26-2.46c.84-.49.84-1.89 0-2.38zM3.36.29C3.1-.02 2.69-.09 2.36.12c-.18.12-.36.3-.36.62v22.5c0 .15.04.29.1.42L12 13.5 3.36.29zM12 12l3.5-5.05L5.11.86c-.14-.07-.28-.11-.42-.12L12 12z"/></svg>
+          Google Play
+        </a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat">
+          <span class="stat-value">BLE 5.0+</span>
+          <span class="stat-label">Bluetooth</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-value">AES-128</span>
+          <span class="stat-label">Mã hóa</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-value">&lt; 2s</span>
+          <span class="stat-label">Kết nối</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features Section -->
+  <section class="features" id="features">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Tính năng</span>
+        <h2>Mọi thứ bạn cần,<br>ngay trên điện thoại.</h2>
+        <p>Quản lý xe MyBike chưa bao giờ dễ dàng đến thế.</p>
+      </div>
+      <div class="features-grid">
+        <div class="feature-card feature-card-large">
+          <div class="feature-icon feature-icon-blue">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+          </div>
+          <h3>Mở/Khóa xe từ xa</h3>
+          <p>Chạm một lần để mở khóa. Kết nối BLE tự động nhận diện xe trong phạm vi, không cần chìa khóa vật lý.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon feature-icon-green">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
+          </div>
+          <h3>Trạng thái thời gian thực</h3>
+          <p>Pin, tốc độ, ODO – tất cả hiển thị trực tiếp trên màn hình.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon feature-icon-purple">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+          </div>
+          <h3>Widget thông minh</h3>
+          <p>Xem trạng thái xe ngay từ màn hình chính, không cần mở ứng dụng.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon feature-icon-orange">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          </div>
+          <h3>Bảo mật tuyệt đối</h3>
+          <p>Mã hóa AES-128 end-to-end. Khóa được lưu an toàn trong Keychain/Keystore.</p>
+        </div>
+        <div class="feature-card feature-card-large">
+          <div class="feature-icon feature-icon-cyan">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+          </div>
+          <h3>Tự động kết nối lại</h3>
+          <p>Xe tự nhận diện khi bạn đến gần. Kết nối lại tức thì sau khi mất sóng, không cần thao tác thủ công.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Security Section -->
+  <section class="security" id="security">
+    <div class="container">
+      <div class="security-grid">
+        <div class="security-content">
+          <span class="section-tag">Bảo mật</span>
+          <h2>Bảo vệ xe của bạn<br>với công nghệ tiên tiến.</h2>
+          <p>MyBike Smartkey sử dụng các tiêu chuẩn bảo mật cao nhất để đảm bảo chỉ bạn mới có thể điều khiển xe.</p>
+          <div class="security-features">
+            <div class="security-item">
+              <div class="security-check">✓</div>
+              <div>
+                <strong>Mã hóa BLE cấp liên kết</strong>
+                <p>Mọi giao tiếp Bluetooth đều được mã hóa AES-128.</p>
+              </div>
+            </div>
+            <div class="security-item">
+              <div class="security-check">✓</div>
+              <div>
+                <strong>Xác thực hai lớp</strong>
+                <p>Ghép nối an toàn qua AccessorySetup Kit (iOS) / CDM (Android).</p>
+              </div>
+            </div>
+            <div class="security-item">
+              <div class="security-check">✓</div>
+              <div>
+                <strong>Lưu trữ khóa cục bộ</strong>
+                <p>Khóa xác thực được bảo vệ bởi Keychain (iOS) / Keystore (Android).</p>
+              </div>
+            </div>
+            <div class="security-item">
+              <div class="security-check">✓</div>
+              <div>
+                <strong>Không máy chủ từ xa</strong>
+                <p>Dữ liệu không rời khỏi thiết bị. Hoàn toàn offline.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="security-visual">
+          <div class="shield-container">
+            <div class="shield-ring shield-ring-1"></div>
+            <div class="shield-ring shield-ring-2"></div>
+            <div class="shield-ring shield-ring-3"></div>
+            <div class="shield-icon">
+              <svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="url(#shield-grad)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                <polyline points="9 12 11 14 15 10"/>
+                <defs><linearGradient id="shield-grad" x1="4" y1="2" x2="20" y2="22"><stop stop-color="#6366f1"/><stop offset="1" stop-color="#22d3ee"/></linearGradient></defs>
+              </svg>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Support Section -->
+  <section class="support" id="support">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Hỗ trợ</span>
+        <h2>Cần giúp đỡ?</h2>
+        <p>Chúng tôi luôn sẵn sàng hỗ trợ bạn.</p>
+      </div>
+      <div class="support-grid">
+        <a href="https://github.com/My-Bike-Smartkey/mybike-smartkey/issues/new?template=bug_report.yml" class="support-card">
+          <div class="support-icon support-icon-red">🐛</div>
+          <h3>Báo cáo lỗi</h3>
+          <p>Gặp sự cố? Tạo báo cáo lỗi để chúng tôi khắc phục nhanh nhất.</p>
+          <span class="support-link">Tạo báo cáo →</span>
+        </a>
+        <a href="https://github.com/My-Bike-Smartkey/mybike-smartkey/issues/new?template=connectivity_issue.yml" class="support-card">
+          <div class="support-icon support-icon-blue">📡</div>
+          <h3>Sự cố kết nối</h3>
+          <p>Vấn đề Bluetooth? Báo cáo chi tiết để chúng tôi phân tích.</p>
+          <span class="support-link">Báo cáo →</span>
+        </a>
+        <a href="https://github.com/My-Bike-Smartkey/mybike-smartkey/issues/new?template=feature_request.yml" class="support-card">
+          <div class="support-icon support-icon-green">✨</div>
+          <h3>Đề xuất tính năng</h3>
+          <p>Có ý tưởng hay? Chia sẻ với chúng tôi để cải thiện ứng dụng.</p>
+          <span class="support-link">Đề xuất →</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="nav-logo">
+            <div class="logo-icon">
+              <svg viewBox="0 0 32 32" fill="none"><rect width="32" height="32" rx="8" fill="url(#logo-grad2)"/><path d="M10 22V10h4l4 6 4-6h4v12h-3.5v-7.5L19 18h-2l-3.5-3.5V22H10z" fill="white"/><defs><linearGradient id="logo-grad2" x1="0" y1="0" x2="32" y2="32"><stop stop-color="#6366f1"/><stop offset="1" stop-color="#8b5cf6"/></linearGradient></defs></svg>
+            </div>
+            <span>MyBike Smartkey</span>
+          </div>
+          <p class="footer-desc">Ứng dụng chính thức điều khiển xe máy điện MyBike qua Bluetooth Low Energy.</p>
+        </div>
+        <div class="footer-links-group">
+          <h4>Sản phẩm</h4>
+          <a href="#features">Tính năng</a>
+          <a href="#security">Bảo mật</a>
+          <a href="#support">Hỗ trợ</a>
+        </div>
+        <div class="footer-links-group">
+          <h4>Pháp lý</h4>
+          <a href="privacy.html">Chính sách quyền riêng tư</a>
+          <a href="license.html">Thỏa thuận cấp phép</a>
+          <a href="terms.html">Điều khoản sử dụng</a>
+        </div>
+        <div class="footer-links-group">
+          <h4>Liên hệ</h4>
+          <a href="mailto:support@mybike.app">support@mybike.app</a>
+          <a href="mailto:privacy@mybike.app">privacy@mybike.app</a>
+          <a href="https://github.com/My-Bike-Smartkey/mybike-smartkey">GitHub</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 MyBike Technology. Bảo lưu mọi quyền.</p>
+        <div class="footer-badges">
+          <span class="badge">iOS 18.0+</span>
+          <span class="badge">Android 14+</span>
+          <span class="badge">v2.0.0</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Navbar scroll effect
+    const navbar = document.getElementById('navbar');
+    window.addEventListener('scroll', () => {
+      navbar.classList.toggle('scrolled', window.scrollY > 50);
+    });
+
+    // Mobile menu toggle
+    const navToggle = document.getElementById('nav-toggle');
+    const mobileMenu = document.getElementById('mobile-menu');
+    navToggle.addEventListener('click', () => {
+      navToggle.classList.toggle('active');
+      mobileMenu.classList.toggle('active');
+    });
+
+    // Close mobile menu on link click
+    mobileMenu.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => {
+        navToggle.classList.remove('active');
+        mobileMenu.classList.remove('active');
+      });
+    });
+
+    // Intersection Observer for animations
+    const observerOptions = { threshold: 0.1, rootMargin: '0px 0px -50px 0px' };
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, observerOptions);
+
+    document.querySelectorAll('.feature-card, .support-card, .security-item').forEach(el => {
+      observer.observe(el);
+    });
+  </script>
+</body>
+</html>

@@ -1,4 +1,6 @@
 # Support URL for App Store Connect
-# This page will redirect to the GitHub Issues page
+# These URLs point to the GitHub Pages site
 
-URL=https://github.com/mybike-technology/mybike-smartkey/issues
+- Support URL: https://my-bike-smartkey.github.io/mybike-smartkey/
+- Privacy Policy URL: https://my-bike-smartkey.github.io/mybike-smartkey/privacy.html
+- Terms of Use URL: https://my-bike-smartkey.github.io/mybike-smartkey/terms.html
